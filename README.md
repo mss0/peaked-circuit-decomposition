@@ -4,7 +4,7 @@ This repository contains my solution to problems 7 and 8 of the **[BlueQubit pea
 
 ## Overview of the problem
 
-A *peaked circuit* is a quantum circuit designed to produce a specific output with an very high probability. The output of a quantum circuit is a state that can be encoded by a *bitstring*, which is a string of 0s and 1s. The challenge is to find the *peak bitstring*, i.e. the bitstring that appears with exceptionally high probability, for the given circuits.
+A *peaked circuit* is a quantum circuit designed to produce a specific output with a very high probability. The output of a quantum circuit is a state that can be encoded by a *bitstring*, which is a string of 0s and 1s. The challenge is to find the *peak bitstring*, i.e. the bitstring that appears with exceptionally high probability, for the given circuits.
 
 Peaked circuits were introduced by [S. Aaronson and Y. Zhang](https://arxiv.org/pdf/2404.14493) to verify *quantum advantage*, i.e. prove that quantum computers can solve a certain class of problem more effectively than classical computers. Since peaked circuits appear random, a classical computer would have to simulate the entire circuit to find the peak bitstring, which should be infeasible. Conversely, a quantum computer would only have to run a few times, until the peak becomes obvious. By attacking peaked circuits as in this challenge, we intend to reveal the limits of classical simulation.
 
