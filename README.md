@@ -10,7 +10,7 @@ Peaked circuits were introduced by [S. Aaronson and Y. Zhang](https://arxiv.org/
 
 ## Approach
 
-If the circuit is too large to be feasibly simulated, one may investigate if it can be broken down into multiple noninteracting subcircuits. This can be determined by studying the *interaction graph*, in which edges represent interactions between qubits (nodes). Two qubits are said to interact if they are acted upon by the same quantum gate, whose operation is represented by a unitary matrix. Hence, edges in the interaction graph can have an `gate` attribute.
+If the circuit is too large to be feasibly simulated, one may investigate if it can be broken down into multiple noninteracting subcircuits. This can be determined by studying the *interaction graph*, in which edges represent interactions between qubits (nodes). Two qubits are said to interact if they are acted upon by the same quantum gate, whose operation is represented by a unitary matrix. Qubits in different connected components of the interaction graph therefore never interact, so the connected components are used to generate the subcircuits.
 
 If the circuit can be decomposed, the subcircuits are simulated separately and the results are combined to determine the peak bitstring. The details of this method are discussed in the notebook.
 
